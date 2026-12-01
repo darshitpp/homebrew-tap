@@ -1,8 +1,8 @@
 # DRAFT cask for darshitpp/homebrew-tap (Casks/daak.rb).
 # scripts/release.sh sets version and sha256 from the real .dmg.
 cask "daak" do
-  version "0.1.6"
-  sha256 "23ea5f67b90fb0b8c6439ca21a1d02b1d46abe52b2e0c72883647d8d563ef55a"
+  version "0.1.7"
+  sha256 "4d696534bc3b55e8ac726e359ceac8f51fd737a18690d8e74c99c802d0506862"
 
   url "https://github.com/darshitpp/daak/releases/download/v#{version}/Daak-#{version}.dmg"
   name "Daak"
